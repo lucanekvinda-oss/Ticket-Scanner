@@ -3,13 +3,13 @@
   "event": "Marlon Hoffstadt Free Rave Ibiza",
   "venue": "Amnesia Ibiza",
   "event_date": "2026-07-08",
-  "last_checked": "2026-07-02T00:00:00Z",
+  "last_checked": "2026-07-03T00:00:00Z",
   "categories": [
     {
       "name": "General Admission",
       "price": "€0.00",
       "status": "sold out",
-      "details": "Free entry to the event held July 8, 2026 at Amnesia Ibiza"
+      "details": "Free entry (charity event, €5 contribution collected at the door)"
     },
     {
       "name": "Water Pack (5 Bottles)",
@@ -28,9 +28,19 @@
       "price": "€90.00",
       "status": "available",
       "details": "25% off, quantity selector 0-5 units. Premium drinks are not included with this package"
+    },
+    {
+      "name": "Amnesia 50th Anniversary Black T-Shirt",
+      "price": "€40.00",
+      "status": "available",
+      "details": "Merchandise, pick up at Amnesia store during event"
+    },
+    {
+      "name": "Amnesia 50th Anniversary White T-Shirt",
+      "price": "€40.00",
+      "status": "available",
+      "details": "Merchandise, pick up at Amnesia store during event"
     }
   ],
-  "notices": [
-    "Merchandise also available separately: \"Official Amnesia 50th Anniversary Merchandise\""
-  ]
+  "notices": []
 }
