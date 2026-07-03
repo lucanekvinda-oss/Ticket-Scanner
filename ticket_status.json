@@ -1,9 +1,9 @@
 {
   "url": "https://sales.ticketing.cm.com/marlonhoffstadt-amnesia-8thjuly2026/en-gb/46bb5153-44fc-4c3d-92d9-97e8f4881137",
-  "event": "Marlon Hoffstadt Free Rave Ibiza",
+  "event": "Marlon Hoffstadt presents Free Rave Ibiza",
   "venue": "Amnesia Ibiza",
   "event_date": "2026-07-08",
-  "last_checked": "2026-07-02T00:00:00Z",
+  "last_checked": "2026-07-03T12:03:36Z",
   "categories": [
     {
       "name": "General Admission",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Water Pack (5 Bottles)",
-      "price": "€40.00",
+      "price": "€60.00",
       "status": "available",
       "details": "25% off, quantity selector 0-5 units"
     },
@@ -31,6 +31,6 @@
     }
   ],
   "notices": [
-    "Merchandise also available separately: \"Official Amnesia 50th Anniversary Merchandise\""
+    "Page describes this as the first complimentary event held at Amnesia Ibiza since its establishment in 1976; no notices about new ticket releases or additional dates found"
   ]
 }
